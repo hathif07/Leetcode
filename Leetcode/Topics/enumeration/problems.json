@@ -5,8 +5,28 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-11-16T06:43:47.741Z",
+  "updatedAt": "2026-11-28T17:48:30.101Z",
   "problems": [
+    {
+      "frontendId": "3483",
+      "title": "Unique 3-Digit Even Numbers",
+      "slug": "unique-3-digit-even-numbers",
+      "problemName": "3483-unique-3-digit-even-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-3-digit-even-numbers/",
+      "folderPath": "Leetcode/Easy/3483-unique-3-digit-even-numbers/",
+      "readmePath": "Leetcode/Easy/3483-unique-3-digit-even-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3483-unique-3-digit-even-numbers.py",
+          "path": "Leetcode/Easy/3483-unique-3-digit-even-numbers/Python3/3483-unique-3-digit-even-numbers.py",
+          "sha": "9458097b41079b9bb4a16ba7e1c952df14cef15f",
+          "lastSyncedAt": "2026-11-28T17:48:30.101Z"
+        }
+      ]
+    },
     {
       "frontendId": "3751",
       "title": "Total Waviness of Numbers in Range I",

@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 82 | 71 | 11 | 0 |
+| 83 | 72 | 11 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 4 days | 72 |
+| 1 days | 4 days | 73 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-25 | 2 |
 | 2026-08-28 | 1 |
 | 2026-09-02 | 1 |
 | 2026-09-04 | 1 |
@@ -29,27 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-09-30 | 2 |
 | 2026-10-05 | 1 |
 | 2026-10-25 | 1 |
+| 2026-11-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 30 | 37% |
-| String | 30 | 37% |
+| Array | 31 | 37% |
+| String | 30 | 36% |
 | Math | 27 | 33% |
+| Hash Table | 15 | 18% |
 | Bit Manipulation | 14 | 17% |
-| Hash Table | 14 | 17% |
 | Two Pointers | 14 | 17% |
 | Dynamic Programming | 9 | 11% |
-| Sorting | 7 | 9% |
+| Sorting | 7 | 8% |
+| Recursion | 5 | 6% |
 | Simulation | 5 | 6% |
-| Bracket Sequences | 4 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 30 |
+| [Array](Topics/array/) | 31 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -63,12 +63,12 @@ Contains topicwise list of solved problems.
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 9 |
-| [Enumeration](Topics/enumeration/) | 2 |
+| [Enumeration](Topics/enumeration/) | 3 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Game Theory](Topics/game-theory/) | 1 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 3 |
-| [Hash Table](Topics/hash-table/) | 14 |
+| [Hash Table](Topics/hash-table/) | 15 |
 | [Impartial Game](Topics/impartial-game/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 2 |
@@ -80,7 +80,7 @@ Contains topicwise list of solved problems.
 | [Nim Game](Topics/nim-game/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
-| [Recursion](Topics/recursion/) | 4 |
+| [Recursion](Topics/recursion/) | 5 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 5 |
 | [Sorting](Topics/sorting/) | 7 |

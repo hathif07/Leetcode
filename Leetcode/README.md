@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 84 | 73 | 11 | 0 |
+| 85 | 74 | 11 | 0 |
 
 ## Activity
 
@@ -28,21 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-10-05 | 1 |
 | 2026-10-25 | 1 |
 | 2026-11-28 | 1 |
-| 2026-12-02 | 1 |
+| 2026-12-02 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 31 | 37% |
-| String | 31 | 37% |
+| String | 32 | 38% |
+| Array | 31 | 36% |
 | Math | 27 | 32% |
 | Hash Table | 15 | 18% |
-| Bit Manipulation | 14 | 17% |
-| Two Pointers | 14 | 17% |
+| Bit Manipulation | 14 | 16% |
+| Two Pointers | 14 | 16% |
 | Dynamic Programming | 9 | 11% |
+| Simulation | 7 | 8% |
 | Sorting | 7 | 8% |
-| Simulation | 6 | 7% |
 | Recursion | 5 | 6% |
 
 ## Topics
@@ -82,10 +82,10 @@ Contains topicwise list of solved problems.
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Recursion](Topics/recursion/) | 5 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
-| [Simulation](Topics/simulation/) | 6 |
+| [Simulation](Topics/simulation/) | 7 |
 | [Sorting](Topics/sorting/) | 7 |
 | [Stack](Topics/stack/) | 4 |
-| [String](Topics/string/) | 31 |
+| [String](Topics/string/) | 32 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |

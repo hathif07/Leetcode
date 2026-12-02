@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "heap-priority-queue",
+    "name": "Heap (Priority Queue)",
+    "tagId": "61050"
+  },
+  "updatedAt": "2026-12-02T12:04:01.549Z",
+  "problems": [
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "Leetcode/Medium/0347-top-k-frequent-elements/",
+      "readmePath": "Leetcode/Medium/0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0347-top-k-frequent-elements.py",
+          "path": "Leetcode/Medium/0347-top-k-frequent-elements/Python3/0347-top-k-frequent-elements.py",
+          "sha": "136649a8e4421eb6287b233ad32a2be205c557ef",
+          "lastSyncedAt": "2026-12-02T12:04:01.549Z"
+        }
+      ]
+    }
+  ]
+}

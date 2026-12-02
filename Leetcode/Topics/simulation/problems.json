@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-11-16T06:43:05.036Z",
+  "updatedAt": "2026-12-02T11:02:57.410Z",
   "problems": [
     {
       "frontendId": "67",
@@ -104,6 +104,26 @@
           "path": "Leetcode/2946-matrix-similarity-after-cyclic-shifts/2946-matrix-similarity-after-cyclic-shifts.py",
           "sha": "c2cef57fc1a1092860d2233aa36a30df5fb2b516",
           "lastSyncedAt": "2026-11-16T06:42:43.336Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3498",
+      "title": "Reverse Degree of a String",
+      "slug": "reverse-degree-of-a-string",
+      "problemName": "3498-reverse-degree-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-degree-of-a-string/",
+      "folderPath": "Leetcode/Easy/3498-reverse-degree-of-a-string/",
+      "readmePath": "Leetcode/Easy/3498-reverse-degree-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3498-reverse-degree-of-a-string.py",
+          "path": "Leetcode/Easy/3498-reverse-degree-of-a-string/Python3/3498-reverse-degree-of-a-string.py",
+          "sha": "bca1ee1ac3efe180a18ffc61a8803505ddd84b30",
+          "lastSyncedAt": "2026-12-02T11:02:57.410Z"
         }
       ]
     }

@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-02T11:05:19.964Z",
+  "updatedAt": "2026-12-02T11:24:23.637Z",
   "problems": [
     {
       "frontendId": "67",
@@ -84,6 +84,26 @@
           "path": "Leetcode/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one.py",
           "sha": "5ba4c1bde94c82eb7821d1a786da5c6e9dc2a40b",
           "lastSyncedAt": "2026-11-16T06:43:05.036Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2243",
+      "title": "Calculate Digit Sum of a String",
+      "slug": "calculate-digit-sum-of-a-string",
+      "problemName": "2243-calculate-digit-sum-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/calculate-digit-sum-of-a-string/",
+      "folderPath": "Leetcode/Easy/2243-calculate-digit-sum-of-a-string/",
+      "readmePath": "Leetcode/Easy/2243-calculate-digit-sum-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2243-calculate-digit-sum-of-a-string.py",
+          "path": "Leetcode/Easy/2243-calculate-digit-sum-of-a-string/Python3/2243-calculate-digit-sum-of-a-string.py",
+          "sha": "acc1fb8d94c44836463d10a54360ffae376f54f5",
+          "lastSyncedAt": "2026-12-02T11:24:23.637Z"
         }
       ]
     },

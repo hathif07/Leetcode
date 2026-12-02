@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-02T11:05:19.964Z",
+  "updatedAt": "2026-12-02T11:24:23.637Z",
   "problems": [
     {
       "frontendId": "13",
@@ -524,6 +524,26 @@
           "path": "Leetcode/1967-number-of-strings-that-appear-as-substrings-in-word/1967-number-of-strings-that-appear-as-substrings-in-word.py",
           "sha": "0f4caf4cc84447044d72093357ad7854ccc16bcd",
           "lastSyncedAt": "2026-11-16T06:39:36.720Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2243",
+      "title": "Calculate Digit Sum of a String",
+      "slug": "calculate-digit-sum-of-a-string",
+      "problemName": "2243-calculate-digit-sum-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/calculate-digit-sum-of-a-string/",
+      "folderPath": "Leetcode/Easy/2243-calculate-digit-sum-of-a-string/",
+      "readmePath": "Leetcode/Easy/2243-calculate-digit-sum-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2243-calculate-digit-sum-of-a-string.py",
+          "path": "Leetcode/Easy/2243-calculate-digit-sum-of-a-string/Python3/2243-calculate-digit-sum-of-a-string.py",
+          "sha": "acc1fb8d94c44836463d10a54360ffae376f54f5",
+          "lastSyncedAt": "2026-12-02T11:24:23.637Z"
         }
       ]
     },

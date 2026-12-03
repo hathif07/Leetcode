@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 86 | 74 | 12 | 0 |
+| 87 | 75 | 12 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 74 |
+| 2 days | 4 days | 75 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-02 | 1 |
 | 2026-09-04 | 1 |
 | 2026-09-07 | 1 |
 | 2026-09-09 | 1 |
@@ -29,15 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-10-25 | 1 |
 | 2026-11-28 | 1 |
 | 2026-12-02 | 3 |
+| 2026-12-03 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
+| String | 33 | 38% |
 | Array | 32 | 37% |
-| String | 32 | 37% |
 | Math | 27 | 31% |
-| Hash Table | 16 | 19% |
+| Hash Table | 16 | 18% |
 | Bit Manipulation | 14 | 16% |
 | Two Pointers | 14 | 16% |
 | Dynamic Programming | 9 | 10% |
@@ -88,7 +88,7 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 7 |
 | [Sorting](Topics/sorting/) | 8 |
 | [Stack](Topics/stack/) | 4 |
-| [String](Topics/string/) | 32 |
+| [String](Topics/string/) | 33 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |

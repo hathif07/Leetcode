@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-02T11:24:23.637Z",
+  "updatedAt": "2026-12-03T17:23:03.772Z",
   "problems": [
     {
       "frontendId": "13",
@@ -524,6 +524,26 @@
           "path": "Leetcode/1967-number-of-strings-that-appear-as-substrings-in-word/1967-number-of-strings-that-appear-as-substrings-in-word.py",
           "sha": "0f4caf4cc84447044d72093357ad7854ccc16bcd",
           "lastSyncedAt": "2026-11-16T06:39:36.720Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2124",
+      "title": "Check if All A's Appears Before All B's",
+      "slug": "check-if-all-as-appears-before-all-bs",
+      "problemName": "2124-check-if-all-as-appears-before-all-bs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/",
+      "folderPath": "Leetcode/Easy/2124-check-if-all-as-appears-before-all-bs/",
+      "readmePath": "Leetcode/Easy/2124-check-if-all-as-appears-before-all-bs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2124-check-if-all-as-appears-before-all-bs.py",
+          "path": "Leetcode/Easy/2124-check-if-all-as-appears-before-all-bs/Python3/2124-check-if-all-as-appears-before-all-bs.py",
+          "sha": "88d12546cbe11e5da957088f363ac778ca448e81",
+          "lastSyncedAt": "2026-12-03T17:23:03.772Z"
         }
       ]
     },

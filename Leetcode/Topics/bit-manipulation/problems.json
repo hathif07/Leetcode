@@ -5,17 +5,17 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-08T17:17:35.188Z",
+  "updatedAt": "2026-12-08T17:18:38.176Z",
   "problems": [
     {
       "frontendId": "67",
       "title": "Add Binary",
       "slug": "add-binary",
       "problemName": "0067-add-binary",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
-      "folderPath": "Leetcode/Easy/0067-add-binary/",
-      "readmePath": "Leetcode/Easy/0067-add-binary/README.md",
+      "folderPath": "Leetcode/Medium/0067-add-binary/",
+      "readmePath": "Leetcode/Medium/0067-add-binary/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -23,7 +23,7 @@
           "filename": "0067-add-binary.py",
           "path": "Leetcode/0067-add-binary/0067-add-binary.py",
           "sha": "f2ed86320d3f152e5198d227067d906829d9abc8",
-          "lastSyncedAt": "2026-11-16T06:41:19.668Z"
+          "lastSyncedAt": "2026-12-08T17:18:38.176Z"
         }
       ]
     },

@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-08T17:15:08.578Z",
+  "updatedAt": "2026-12-08T17:20:56.878Z",
   "problems": [
     {
       "frontendId": "1022",
@@ -23,7 +23,7 @@
           "filename": "1022-sum-of-root-to-leaf-binary-numbers.c",
           "path": "Leetcode/1022-sum-of-root-to-leaf-binary-numbers/1022-sum-of-root-to-leaf-binary-numbers.c",
           "sha": "aa9422ccb1b08951b602e5f82882b41f4c341320",
-          "lastSyncedAt": "2026-11-16T06:43:10.917Z"
+          "lastSyncedAt": "2026-12-08T17:20:56.878Z"
         }
       ]
     },

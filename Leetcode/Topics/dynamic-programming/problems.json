@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-08T17:10:23.724Z",
+  "updatedAt": "2026-12-08T17:10:31.137Z",
   "problems": [
     {
       "frontendId": "70",
@@ -63,7 +63,7 @@
           "filename": "0119-pascals-triangle-ii.py",
           "path": "Leetcode/0119-pascals-triangle-ii/0119-pascals-triangle-ii.py",
           "sha": "c106850f264fffde348607ead11977f035c44fd1",
-          "lastSyncedAt": "2026-11-16T06:40:09.218Z"
+          "lastSyncedAt": "2026-12-08T17:10:31.137Z"
         }
       ]
     },

@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-08T17:15:52.525Z",
+  "updatedAt": "2026-12-08T17:16:34.172Z",
   "problems": [
     {
       "frontendId": "21",
@@ -83,7 +83,7 @@
           "filename": "0326-power-of-three.py",
           "path": "Leetcode/0326-power-of-three/0326-power-of-three.py",
           "sha": "f3da1a2e909e6b190ca952f1965c4f31b16ab07d",
-          "lastSyncedAt": "2026-12-08T17:09:49.059Z"
+          "lastSyncedAt": "2026-12-08T17:16:34.172Z"
         }
       ]
     },

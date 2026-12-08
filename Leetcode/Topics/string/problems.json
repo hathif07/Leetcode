@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-08T17:15:46.598Z",
+  "updatedAt": "2026-12-08T17:16:39.169Z",
   "problems": [
     {
       "frontendId": "13",
@@ -523,7 +523,7 @@
           "filename": "1967-number-of-strings-that-appear-as-substrings-in-word.py",
           "path": "Leetcode/1967-number-of-strings-that-appear-as-substrings-in-word/1967-number-of-strings-that-appear-as-substrings-in-word.py",
           "sha": "0f4caf4cc84447044d72093357ad7854ccc16bcd",
-          "lastSyncedAt": "2026-12-08T17:09:54.694Z"
+          "lastSyncedAt": "2026-12-08T17:16:39.169Z"
         }
       ]
     },

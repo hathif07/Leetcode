@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 88 | 76 | 12 | 0 |
+| 88 | 75 | 13 | 0 |
 
 ## Activity
 

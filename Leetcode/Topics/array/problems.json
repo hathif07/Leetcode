@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-08T17:14:41.303Z",
+  "updatedAt": "2026-12-08T17:15:00.964Z",
   "problems": [
     {
       "frontendId": "1",
@@ -523,7 +523,7 @@
           "filename": "3718-smallest-missing-multiple-of-k.py",
           "path": "Leetcode/3718-smallest-missing-multiple-of-k/3718-smallest-missing-multiple-of-k.py",
           "sha": "3ef31c227848731831ee42f47184de7027b4b689",
-          "lastSyncedAt": "2026-12-08T17:08:20.244Z"
+          "lastSyncedAt": "2026-12-08T17:15:00.964Z"
         }
       ]
     },

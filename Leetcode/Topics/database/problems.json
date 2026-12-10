@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-09T16:49:09.372Z",
+  "updatedAt": "2026-12-10T16:25:01.889Z",
   "problems": [
     {
       "frontendId": "175",
@@ -64,6 +64,26 @@
           "path": "Leetcode/Easy/0182-duplicate-emails/MySQL/0182-duplicate-emails.sql",
           "sha": "a878dbc9f049f34300bb4b3838104749dd535e47",
           "lastSyncedAt": "2026-12-09T16:49:09.372Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "196",
+      "title": "Delete Duplicate Emails",
+      "slug": "delete-duplicate-emails",
+      "problemName": "0196-delete-duplicate-emails",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-duplicate-emails/",
+      "folderPath": "Leetcode/Easy/0196-delete-duplicate-emails/",
+      "readmePath": "Leetcode/Easy/0196-delete-duplicate-emails/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0196-delete-duplicate-emails.sql",
+          "path": "Leetcode/Easy/0196-delete-duplicate-emails/MySQL/0196-delete-duplicate-emails.sql",
+          "sha": "55ea154120df5579322670d67b269695aa8b5632",
+          "lastSyncedAt": "2026-12-10T16:25:01.889Z"
         }
       ]
     }
